@@ -24,7 +24,7 @@ export default function Header() {
   return (
     <header className="header">
       <div className="container header__row">
-        <Link to="/" className="header__logo" aria-label="Лисий кернинг — на главную">
+        <Link to="/" className="header__logo" aria-label="Arté Studio — на главную">
           <Logo />
         </Link>
         <button type="button" className="burger" aria-expanded={open} aria-controls="menu"

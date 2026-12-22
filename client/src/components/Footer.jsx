@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container footer__grid">
         <div>
           <Logo />
-          <p>Дизайн-студия полного цикла. Подгоняем всё, вплоть до расстояния между буквами.</p>
+          <p>Дизайн-студия полного цикла. Тихий дизайн, в котором нет лишнего.</p>
         </div>
         <div>
           <h2 className="footer__title">Контакты</h2>
@@ -24,7 +24,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="container footer__bottom">
-        <span>© {new Date().getFullYear()} «Лисий кернинг». Вымышленная студия, учебный проект.</span>
+        <span>© {new Date().getFullYear()} Arté Studio. Вымышленная студия, учебный проект.</span>
         <Link to="/admin">Вход для сотрудников</Link>
       </div>
     </footer>

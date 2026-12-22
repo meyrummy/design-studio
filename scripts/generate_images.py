@@ -305,7 +305,7 @@ def city_map():
     s += '<path d="M0 270L1600 225M780 0L850 800" stroke="#fff" stroke-width="30"/>'
     s += '<path d="M818 380c-60-70-80-100-80-135a80 80 0 0 1 160 0c0 35-20 65-80 135Z" fill="#FF5A1F"/><circle cx="818" cy="243" r="28" fill="#fff"/>'
     s += '<g font-family="T" font-size="28" fill="#4a4752"><text x="70" y="262">Чертёжная улица</text><text x="875" y="90">Линейный проспект</text><text x="1150" y="660">река Светлая</text></g>'
-    s += '<rect x="920" y="300" width="330" height="80" rx="40" fill="#16141F"/><text x="955" y="351" font-family="D" font-size="28" fill="#fff">Лисий кернинг</text>'
+    s += '<rect x="920" y="300" width="290" height="80" rx="2" fill="#16141F"/><text x="955" y="351" font-family="D" font-size="28" fill="#fff">Arté Studio</text>'
     return f'<svg width="1600" height="800">{s}</svg>'
 
 

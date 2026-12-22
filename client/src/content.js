@@ -1,13 +1,13 @@
 // Тексты о студии, услуги и команда. Все названия и люди вымышленные.
 export const CONTACTS = {
-  email: 'hello@lisiy-kerning.example',
+  email: 'hello@arte-studio.example',
   phone: '+7 (000) 123-45-67',
   address: 'г. Новый Берег, Чертёжная улица, 7, 3 этаж',
   hours: 'Пн–Пт, 10:00–19:00',
   socials: [
-    { name: 'Telegram', url: 'https://example.com/lisiy-kerning/telegram' },
-    { name: 'Behance', url: 'https://example.com/lisiy-kerning/behance' },
-    { name: 'Dribbble', url: 'https://example.com/lisiy-kerning/dribbble' },
+    { name: 'Telegram', url: 'https://example.com/arte-studio/telegram' },
+    { name: 'Behance', url: 'https://example.com/arte-studio/behance' },
+    { name: 'Dribbble', url: 'https://example.com/arte-studio/dribbble' },
   ],
 };
 

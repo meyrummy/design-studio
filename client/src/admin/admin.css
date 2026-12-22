@@ -3,11 +3,11 @@
 .admin__side { display: flex; flex-direction: column; gap: 28px; padding: 24px; background: var(--surface); border-right: 1px solid var(--line); position: sticky; top: 0; height: 100vh; }
 .admin__logo { text-decoration: none; }
 .admin__side nav { display: flex; flex-direction: column; gap: 6px; }
-.admin__side nav a { display: flex; justify-content: space-between; gap: 8px; padding: 10px 14px; border-radius: 12px; text-decoration: none; font-weight: 700; }
+.admin__side nav a { display: flex; justify-content: space-between; gap: 8px; padding: 10px 14px; border-radius: 2px; text-decoration: none; font-weight: 700; }
 .admin__side nav a:hover { background: var(--paper); }
 .admin__side nav a.active { background: var(--ink); color: var(--paper); }
 .admin__side > .btn { margin-top: auto; }
-.badge { min-width: 24px; padding: 0 7px; border-radius: 20px; background: var(--fox); color: var(--ink); font-size: 13px; text-align: center; }
+.badge { min-width: 24px; padding: 0 7px; border-radius: 20px; background: var(--ink); color: var(--paper); font-size: 13px; text-align: center; }
 .admin__main { padding: clamp(16px, 3vw, 40px); }
 .admin__head { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
 .admin__head h1 { font-size: clamp(26px, 3vw, 36px); margin: 0; }
@@ -15,7 +15,7 @@
 div.admin__filter { max-width: none; }
 .admin__form { max-width: 920px; }
 
-.table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 16px; overflow: hidden; font-size: 15px; }
+.table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 2px; overflow: hidden; font-size: 15px; }
 .table th, .table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; overflow-wrap: anywhere; }
 .table th { font-size: 13px; color: var(--muted); }
 .table td img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; }
@@ -26,9 +26,9 @@ div.admin__filter { max-width: none; }
 .row-actions button { color: var(--danger); }
 .link { text-align: left; }
 .table select.status { min-height: 38px; padding: 6px 10px; min-width: 128px; }
-.status--new { font-weight: 800; border-color: var(--fox) !important; }
+.status--new { font-weight: 800; border-color: var(--ink) !important; }
 
-.preview { width: 240px; border-radius: 12px; }
+.preview { width: 240px; border-radius: 2px; }
 .previews { display: flex; flex-wrap: wrap; gap: 10px; }
 .previews li { position: relative; }
 .previews img { width: 140px; height: 105px; object-fit: cover; border-radius: 10px; }
@@ -48,7 +48,7 @@ div.admin__filter { max-width: none; }
 .login h1 { font-size: 28px; margin: 0; }
 
 .toasts { position: fixed; right: 16px; bottom: 16px; display: grid; gap: 8px; z-index: 50; max-width: calc(100% - 32px); }
-.toast { padding: 14px 20px; border-radius: 12px; background: var(--ok); color: #fff; font-weight: 700; box-shadow: 0 10px 30px rgb(0 0 0 / .2); animation: appear .3s both; }
+.toast { padding: 14px 20px; border-radius: 2px; background: var(--ok); color: #fff; font-weight: 700; box-shadow: 0 10px 30px rgb(0 0 0 / .2); animation: appear .3s both; }
 .toast--error { background: var(--danger); }
 
 /* на планшете и телефоне меню переезжает наверх, строки таблиц становятся карточками */
@@ -66,3 +66,5 @@ div.admin__filter { max-width: none; }
 }
 
 input[type='file'] { max-width: 100%; min-width: 0; }
+
+.admin__side nav a.active .badge { background: var(--paper); color: var(--ink); }

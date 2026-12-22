@@ -8,54 +8,24 @@ import Cta from '../components/Cta.jsx';
 import { ErrorState, Skeletons } from '../components/States.jsx';
 import { SERVICES, STATS, STEPS } from '../content.js';
 
-/** Буквы заголовка «съезжаются» из разрядки — это и есть кернинг */
-function Kerned({ text, from = 0 }) {
-  return (
-    <span className="kerned" aria-hidden="true">
-      {[...text].map((char, i) => (
-        <span key={i} style={{ '--i': i + from, '--shift': i - text.length / 2 }}>{char}</span>
-      ))}
-    </span>
-  );
-}
-
 function Hero() {
   return (
-    <section className="hero">
-      <div className="container">
-        <p className="hero__kicker">Дизайн-студия · с 2018 года</p>
-        <h1 className="hero__title" aria-label="Дизайн, где всё на месте">
-          <Kerned text="Дизайн," />
-          <Kerned text="где всё" from={7} />
-          <span className="hero__accent">
-            <Kerned text="на месте" from={14} />
-            {/* кривая Безье с опорными точками */}
-            <svg viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M5 50C150 5 300 75 595 22" pathLength="1" />
-              <line x1="5" y1="50" x2="150" y2="5" />
-              <circle cx="150" cy="5" r="5" />
-              <rect x="0" y="45" width="10" height="10" />
-              <rect x="590" y="17" width="10" height="10" />
-            </svg>
-          </span>
-        </h1>
-        <div className="hero__bottom">
-          <p>Придумываем бренды, сайты и интерфейсы, в которых выверено всё — от идеи до расстояния между буквами.</p>
-          <div className="actions">
-            <Link to="/works" className="btn">Смотреть работы</Link>
-            <Link to="/contacts#form" className="btn btn--ghost">Обсудить проект</Link>
-          </div>
+    <section className="hero container">
+      <p className="hero__kicker">Дизайн-студия · с 2018 года</p>
+      <h1 className="hero__title">Дизайн,<br /><em>в котором нет лишнего</em></h1>
+      <div className="hero__bottom">
+        <p>Бренды, сайты и интерфейсы: спокойные, ясные и продуманные до деталей.</p>
+        <div className="actions">
+          <Link to="/works" className="btn">Смотреть работы</Link>
+          <Link to="/contacts#form" className="btn btn--ghost">Обсудить проект</Link>
         </div>
-      </div>
-      <div className="ticker" aria-hidden="true">
-        <div>{Array(2).fill('брендинг ✦ веб-дизайн ✦ ui/ux ✦ полиграфия ✦ моушн ✦ ').map((t, i) => <span key={i}>{t.repeat(2)}</span>)}</div>
       </div>
     </section>
   );
 }
 
 export default function Home() {
-  usePageMeta('home', 'Брендинг, сайты, интерфейсы, полиграфия и моушн. Дизайн-студия «Лисий кернинг».');
+  usePageMeta('home', 'Брендинг, сайты, интерфейсы, полиграфия и моушн. Дизайн-студия Arté Studio.');
   const { data, error, loading, retry } = useApi('/projects?featured=true&limit=6');
 
   return (
@@ -76,7 +46,7 @@ export default function Home() {
         )}
       </section>
 
-      <section className="section section--dark">
+      <section className="section">
         <div className="container">
           <Reveal className="section__head">
             <h2>Услуги</h2>
