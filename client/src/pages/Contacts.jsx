@@ -27,7 +27,13 @@ export default function Contacts() {
             <dt>Адрес</dt><dd>{CONTACTS.address}</dd>
             <dt>Часы работы</dt><dd>{CONTACTS.hours}</dd>
           </dl>
-          <img className="map" src="/img/map.webp" alt="Схема проезда: студия у пересечения Чертёжной улицы и Линейного проспекта" width="1600" height="800" loading="lazy" />
+          <iframe
+            className="map"
+            title="Карта: как нас найти"
+            src={`https://maps.google.com/maps?q=${encodeURIComponent('Алматы, проспект Абылай хана, 58')}&z=16&output=embed`}
+            height="320"
+            loading="lazy"
+          />
         </div>
         <div id="form" className="form-card">
           <h2>Обсудить проект</h2>

@@ -333,7 +333,6 @@ def main():
             print(p["slug"])
         for name, *look in PEOPLE:
             shoot(portrait(*look), PUBLIC / f"{name}.webp", (800, 800))
-        shoot(city_map(), PUBLIC / "map.webp", (1600, 800))
         browser_.close()
     tmp.unlink()
 

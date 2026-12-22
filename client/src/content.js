@@ -1,8 +1,8 @@
 // Тексты о студии, услуги и команда. Все названия и люди вымышленные.
 export const CONTACTS = {
   email: 'hello@arte-studio.example',
-  phone: '+7 (000) 123-45-67',
-  address: 'г. Новый Берег, Чертёжная улица, 7, 3 этаж',
+  phone: '+7 (705) 626-31-67',
+  address: 'г. Алматы, проспект Абылай хана, 58, 3 этаж',
   hours: 'Пн–Пт, 10:00–19:00',
   socials: [
     { name: 'Telegram', url: 'https://example.com/arte-studio/telegram' },

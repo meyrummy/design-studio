@@ -179,7 +179,7 @@ textarea { resize: vertical; }
 .contacts { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(24px, 4vw, 64px); align-items: start; }
 .contact-list dt { color: var(--muted); font-size: 14px; }
 .contact-list dd { font-weight: 700; font-size: 20px; margin-bottom: 16px; overflow-wrap: anywhere; }
-.map { filter: grayscale(1); margin-top: 24px; width: 100%; min-height: 220px; object-fit: cover; }
+.map { filter: grayscale(1); margin-top: 24px; width: 100%; min-height: 220px; border: 0; }
 .form-card { background: var(--surface); border: 1px solid var(--line); padding: clamp(20px, 3.5vw, 44px); scroll-margin-top: 96px; }
 .form-card h2 { font-size: 28px; }
 .form { display: grid; gap: 18px; }
